@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:36:41 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Dec  5 14:37:12 2026
+# Process ID: 29482
+# Current directory: /home/zoa/cese/mys/pwm/ip_core/synthesis
+# Command line: vivado
+# Log file: /home/zoa/cese/mys/pwm/ip_core/synthesis/vivado.log
+# Journal file: /home/zoa/cese/mys/pwm/ip_core/synthesis/vivado.jou
+#-----------------------------------------------------------
+start_gui
+create_project managed_ip_project /home/zoa/cese/mys/pwm/ip_core/synthesis/managed_ip_project -part xc7s50csga324-1 -ip
+set_property board_part digilentinc.com:arty-s7-50:part0:1.1 [current_project]
+set_property target_language VHDL [current_project]
+set_property target_simulator XSim [current_project]

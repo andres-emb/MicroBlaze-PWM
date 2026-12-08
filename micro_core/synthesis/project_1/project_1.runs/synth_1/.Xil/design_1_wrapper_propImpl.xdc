@@ -1,0 +1,5 @@
+set_property SRC_FILE_INFO {cfile:/home/zoa/cese/mys/pwm/micro_core/synthesis/project_1/project_1.srcs/constrs_1/imports/Downloads/Arty-S7-50-Master.xdc rfile:../../../project_1.srcs/constrs_1/imports/Downloads/Arty-S7-50-Master.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:32 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN E18 [get_ports pwm_out_0]
+set_property src_info {type:XDC file:1 line:51 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN L17 [get_ports pwm_out_logic]

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# updatemem v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:36:41 MST 2018
+# 
+# Start of session at: Sat Dec  5 18:14:17 2026
+# Process ID: 92463
+# Current directory: /home/zoa/cese/mys/pwm/micro_core/synthesis
+# Command line: updatemem -mode batch -source /tools/Xilinx/SDK/2018.3/scripts/updatemem/main.tcl -notrace -tclargs -meminfo /home/zoa/cese/mys/pwm/micro_core/synthesis/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.mmi -data /tools/Xilinx/SDK/2018.3/data/embeddedsw/lib/microblaze/mb_bootloop_le.elf -proc design_1_i/microblaze_0 -bit /home/zoa/cese/mys/pwm/micro_core/synthesis/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit -out /home/zoa/cese/mys/pwm/micro_core/synthesis/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/download.bit -force
+# Log file: /home/zoa/cese/mys/pwm/micro_core/synthesis/updatemem.log
+# Journal file: /home/zoa/cese/mys/pwm/micro_core/synthesis/updatemem.jou
+#-----------------------------------------------------------
+source /tools/Xilinx/SDK/2018.3/scripts/updatemem/main.tcl -notrace
