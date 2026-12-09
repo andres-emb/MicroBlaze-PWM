@@ -83,5 +83,5 @@ El proyecto contiene salidas generadas de Vivado/SDK, incluido un bitstream y un
 
 ## Documentos
 
-- [Informe del proyecto (ODT)](doc/Informe_IP_PWM_MicroBlaze.odt)
+- [Informe del proyecto (ODT)](doc/Informe_IP_PWM_MicroBlaze.pdf)
 - [Presentación (PPTX)](doc/Informe_IP_PWM_MicroBlaze.pptx)
